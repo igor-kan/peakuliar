@@ -1,0 +1,35 @@
+---
+title: "Peakuliar"
+subtitle: "Health, wellness, and food for peak performance"
+page-layout: full
+listing:
+  contents: "posts/*/index.qmd"
+  sort: "date desc"
+  type: default
+  categories: true
+  sort-ui: [date, title]
+  filter-ui: true
+  fields: [date, title, categories]
+---
+
+::: {.hero-banner}
+# Peakuliar
+### Health, wellness, and food for peak performance
+:::
+
+::: {.callout-note}
+## About this archive
+This site mirrors the Substack publication [Peakuliar](https://peakuliar.substack.com) and publishes each post in Quarto format, preserving the original essay and adding expanded material—code, equations, tables, and worked examples—that did not fit the newsletter format.
+:::
+
+## About
+
+Peakuliar delivers practical tips, unconventional strategies, and tasty recipes to help readers thrive in body and mind, exploring the science and art of health, wellness, and food for peak performance.
+
+## What you will find
+
+- Health & wellness
+- Nutrition & recipes
+- Mental performance
+- Unconventional strategies
+- Body & mind

@@ -1,0 +1,38 @@
+---
+title: "Coming soon"
+subtitle: "Health, wellness, and food for peak performance"
+description: "Peakuliar delivers practical tips, unconventional strategies, and tasty recipes to help readers thrive in body and mind, exploring the science and art of health, wellness, and food for peak performanc"
+author: "Igor Kan"
+date: "2025-08-07"
+categories: ["Peakuliar"]
+format:
+  html:
+    toc: true
+    toc-depth: 3
+---
+
+::: {.callout-note}
+## Coming soon
+
+**Peakuliar** is preparing its first issues. This page will be updated as posts are published on the [Substack publication](https://peakuliar.substack.com).
+:::
+
+## About Peakuliar
+
+Peakuliar delivers practical tips, unconventional strategies, and tasty recipes to help readers thrive in body and mind, exploring the science and art of health, wellness, and food for peak performance.
+
+## Planned themes
+
+- Health & wellness
+- Nutrition & recipes
+- Mental performance
+- Unconventional strategies
+- Body & mind
+
+## Original post
+
+The original Substack placeholder reads: *"Coming soon"*.
+
+## Revision history
+
+- v1.0.0 - 2025-08-07
